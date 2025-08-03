@@ -1,0 +1,57 @@
+html, body { width: auto; 
+        height: 100%;
+        }
+
+header { background-color: blue; 
+        color:#FFF; 
+        width: 85%;
+        height: 8%; 
+        font-family: 'Times New Roman';}
+
+nav { background-color: orange; 
+        color:#FFF; 
+        height: 3%; 
+        width: 85%;
+        }
+
+section { float: left; 
+        background-color: chartreuse; 
+        width:65%;
+        height: 63%; 
+        color: black; 
+        font-family: 'Times New Roman';
+        padding-top: 1%; 
+        padding-right: 2%; 
+        padding-left: 1%; 
+        }
+
+#Titulo {line-height: normal;
+        text-align: center;}
+
+h1 { line-height: 0;}
+
+h4 { padding-left: 8%; 
+        word-spacing: 160px;}
+        
+p {border-bottom: 1px solid #FFF; 
+
+}
+aside { background-color: yellow; 
+        width: 15%; 
+        height: 63%;
+        color: black; 
+        float: left; 
+        padding-top: 1%; 
+        padding-left: 1%;}
+
+footer { text-align: center;
+        background-color: red; 
+        width: 85%; 
+        height:3%;
+        color:#FFF;
+        clear:both;}
+
+header,section,footer,aside,nav, h1, h4 { border-radius: 15px; 
+        margin: 4px
+        
+        }
